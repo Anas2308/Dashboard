@@ -1,0 +1,272 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f5f7fa;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  font-size: 1rem;
+  color: #7f8c8d;
+}
+
+.loading {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  margin-top: 4rem;
+}
+
+.error {
+  background-color: #e74c3c;
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.section {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  color: #2c3e50;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 0.5rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.tab {
+  flex: 1;
+  padding: 1rem 2rem;
+  background: #e0e7ff;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tab:hover {
+  background: #c7d2fe;
+  transform: translateY(-2px);
+}
+
+.tab.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: #667eea;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+.card-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.card-unit {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.profit-card {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  color: white;
+}
+
+.profit-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  font-size: 1.1rem;
+}
+
+.profit-amount {
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.profit-change {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 2px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.profit-change.positive {
+  color: #2ecc71;
+}
+
+.profit-change.negative {
+  color: #e74c3c;
+}
+
+.survival-section {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  color: white;
+}
+
+.survival-section h2,
+.survival-section h3 {
+  color: white;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.stat-card.cash {
+  background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+}
+
+.stat-card.revenue {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+}
+
+.inventory-analysis {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  color: #2c3e50;
+}
+
+.analysis-row {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr 1.5fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  align-items: center;
+}
+
+.analysis-row:first-child {
+  font-weight: 700;
+  background: #f5f7fa;
+  border-radius: 6px;
+}
+
+.analysis-row:last-child {
+  border-bottom: none;
+}
+
+.product-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.metric {
+  text-align: center;
+}
+
+.metric.warning {
+  color: #f39c12;
+  font-weight: 700;
+}
+
+.metric.danger {
+  color: #e74c3c;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 1rem;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card-value {
+    font-size: 2rem;
+  }
+
+  .profit-change {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .analysis-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .analysis-row > div {
+    text-align: left !important;
+  }
+
+  .analysis-row > div::before {
+    content: attr(data-label);
+    font-weight: 600;
+    display: inline-block;
+    width: 120px;
+  }
+}
